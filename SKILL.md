@@ -1,5 +1,5 @@
 ---
-name: lb-detector
+name: logic-bug-detector
 description: Find logic bugs in a codebase by investigating intended behavior, program properties, and concrete counterexamples. Use for logic-bug audits, agentic code review, informal correctness proofs, or checking whether an implementation preserves its contracts and invariants. Support review, proof, and both modes, including an independent proof pass followed by a delayed review handoff.
 ---
 
